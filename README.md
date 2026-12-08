@@ -2,6 +2,8 @@
 
 An AI agent skill that runs your job search the way a sharp chief of staff would. It learns what you actually want, searches for it every morning, scores every role honestly, tailors your resume to the ones worth applying to, tells you who to message to get eyeballs on your resume, and gets smarter from your feedback each week.
 
+<img width="1360" height="900" alt="image" src="https://github.com/user-attachments/assets/b6936449-551c-44fa-b150-29b3eb9de086" />
+
 **Requires the Claude desktop app with the Claude in Chrome extension, or the OpenAI Codex app with its Chrome extension.** Details below.
 
 It interviews you once to build an **Ideal Employer Profile**, then searches LinkedIn, Ashby, Greenhouse, and Lever against it. It scores every role out of 10, drops anything below your threshold, looks up the likely hiring manager and recruiter for each strong match, and logs it all to a tracker. When a role deserves real effort, it tailors your resume and cover letter to the posting. Once a week it marks dead listings, reads your notes on the roles that missed and your application outcomes, looks for patterns, and proposes specific changes to your profile.
